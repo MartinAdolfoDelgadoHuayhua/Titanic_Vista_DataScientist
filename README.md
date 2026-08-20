@@ -99,36 +99,6 @@ titanic-kaggle/
 └── requirements.txt
 ```
 
-## Cómo reproducir
-
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-jupyter notebook notebooks/Titanic_Analisis_Completo.ipynb
-```
-
-O vía los scripts modulares en `src/`:
-
-```bash
-python -m src.train
-python -m src.evaluate
-python -m src.predict_submission --test-csv data/raw/test.csv
-```
-
-## Cómo reproducir con tus propias credenciales de Kaggle
-
-```bash
-pip install kagglehub
-python -c "
-import kagglehub, shutil
-path = kagglehub.competition_download('titanic')
-shutil.copy(f'{path}/train.csv', 'data/raw/train_full.csv')
-shutil.copy(f'{path}/test.csv', 'data/raw/test.csv')
-"
-```
-
-Necesitas un token de la Kaggle API (Account → Create New API Token en kaggle.com → guarda `kaggle.json` en `~/.kaggle/kaggle.json`) y haber aceptado las reglas de la competencia "Titanic" en kaggle.com. El resto del pipeline funciona idéntico, ya que los archivos que usé son mirrors exactos de los oficiales.
-
 ## Limitaciones
 
 - El dataset es pequeño (891 filas de entrenamiento) — la curva de aprendizaje en el notebook muestra que el modelo no se beneficiaría mucho de ajustar más hiperparámetros sin más datos.
