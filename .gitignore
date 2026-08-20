@@ -1,0 +1,12 @@
+# Datos y modelos: se versionan a propósito en este proyecto (dataset público de
+# dominio histórico, ~90KB en total) para que el notebook corra "as is" desde GitHub.
+# Solo se ignoran archivos generados/temporales.
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/
