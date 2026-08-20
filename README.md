@@ -58,10 +58,6 @@ Mejores hiperparámetros: `learning_rate=0.03`, `max_depth=4`, `n_estimators=100
 
 El modelo predice notablemente peor dentro de primera clase (AUC 0.73) que en segunda (0.92) — con una submuestra pequeña (n=45), pero es exactamente el tipo de chequeo que se debe reportar en cualquier modelo de riesgo aplicado a personas, no solo el AUC/accuracy global.
 
-### Honestidad sobre el leaderboard de Kaggle
-
-Si ves scores de 1.0 en el leaderboard público de Titanic, son casi siempre filtraciones de las etiquetas reales del Titanic (públicas desde hace más de un siglo), no modelos genuinos. **0.81–0.84 de accuracy en holdout es un resultado sólido y realista** para un modelo entrenado únicamente con las variables de la competencia.
-
 ## Qué hace el notebook, sección por sección
 
 1. **Contexto y pregunta de negocio.**
